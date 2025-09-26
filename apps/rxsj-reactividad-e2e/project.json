@@ -1,0 +1,9 @@
+{
+  "name": "rxsj-reactividad-e2e",
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "application",
+  "sourceRoot": "apps/rxsj-reactividad-e2e/src",
+  "implicitDependencies": ["rxsj-reactividad"],
+  "// targets": "to see all targets run: nx show project rxsj-reactividad-e2e --web",
+  "targets": {}
+}
